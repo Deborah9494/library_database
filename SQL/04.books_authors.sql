@@ -1,0 +1,64 @@
+USE books;
+-- =====================
+-- BOOKS_AUTHORS
+-- =====================
+
+-- 1 J.K. Rowling
+INSERT INTO BOOKS_AUTHORS VALUES
+(1,1),(2,1),(3,1),(4,1),(5,1),(6,1),(7,1);
+
+-- 2 Suzanne Collins
+INSERT INTO BOOKS_AUTHORS VALUES
+(8,2),(9,2),(10,2);
+
+-- 3 Ken Follett
+INSERT INTO BOOKS_AUTHORS VALUES
+(11,3),(12,3),(13,3),(14,3),(15,3);
+
+-- 4 Ariel Lawhon
+INSERT INTO BOOKS_AUTHORS VALUES
+(16,4);
+
+-- 5 Pierce Brown
+INSERT INTO BOOKS_AUTHORS VALUES
+(17,5),(18,5),(19,5);
+
+-- 6 Brandon Sanderson
+INSERT INTO BOOKS_AUTHORS VALUES
+(20,6),(21,6),(22,6);
+
+-- 7 Lian Hearn
+INSERT INTO BOOKS_AUTHORS VALUES
+(23,7),(24,7),(25,7);
+
+-- 8 Lisa See
+INSERT INTO BOOKS_AUTHORS VALUES
+(26,8),(27,8),(28,8),(29,8),(30,8);
+
+-- 9 George R.R. Martin
+INSERT INTO BOOKS_AUTHORS VALUES
+(31,9),(32,9),(33,9),(34,9),(35,9);
+
+-- 10 Rebecca Yarros
+INSERT INTO BOOKS_AUTHORS VALUES
+(36,10),(37,10),(38,10);
+
+-- 11 Alexandre Dumas
+INSERT INTO BOOKS_AUTHORS VALUES
+(39,11);
+
+-- 12 Arthur Golden
+INSERT INTO BOOKS_AUTHORS VALUES
+(40,12);
+
+-- 13 Holly Jackson
+INSERT INTO BOOKS_AUTHORS VALUES
+(41,13),(42,13),(43,13);
+
+-- 14 L. E. Modesitt Jr.
+INSERT INTO BOOKS_AUTHORS VALUES
+(44,14),(45,14),(46,14);
+
+-- 15 Andrzej Sapkowski
+INSERT INTO BOOKS_AUTHORS VALUES
+(47,15),(48,15),(49,15),(50,15),(51,15),(52,15),(53,15),(54,15);
